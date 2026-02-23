@@ -1,0 +1,11 @@
+Molecule,Formula,MW (g/mol),N_electrons,mu_literature (D),IMF_strength,Tb_predicted (C),Tb_measured (C),eta_predicted (mPa-s),eta_measured (mPa-s),Cost ($/L),H_bonding
+1-Decanol,C10H22O,158.3,90,1.76,108.59,248.3,232.7,3.011,4.603,5.8,True
+Diethyl ether,C4H10O,74.1,42,1.15,49.94,68.8,34.4,0.547,0.183,3.2,False
+Dodecane,C12H26,170.3,98,0.0,98.0,215.9,210.1,2.566,1.172,3.1,False
+Benzene,C6H6,78.1,42,0.0,42.0,44.5,78.8,0.214,0.309,1.5,False
+1-Butanol,C4H10O,74.1,42,1.66,58.53,95.1,116.0,0.908,1.794,2.5,True
+Diethylene glycol,C4H10O3,106.1,58,2.31,90.02,191.5,246.8,2.231,11.985,2.2,True
+Acetone,C3H6O,58.1,32,2.88,81.77,166.2,54.8,1.884,0.212,2.1,False
+Hexane,C6H14,86.2,50,0.0,50.0,69.0,69.7,0.55,0.265,1.8,False
+Decane,C10H22,142.3,82,0.0,82.0,166.9,176.4,1.894,0.834,2.4,False
+Ethylene glycol,C2H6O2,62.1,34,2.28,65.19,115.5,194.0,1.188,8.545,1.9,True

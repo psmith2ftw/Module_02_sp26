@@ -1,0 +1,41 @@
+Module 2: Heat Transfer Fluid Selection - Student Data Package
+Student: Balanay, Nico
+
+SYSTEM REQUIREMENTS
+Required boiling point:  > 200 degrees C
+Maximum viscosity at 100 degrees C:  < 5.0 mPa-s
+Operating temperature range:  100-180 degrees C
+
+MODEL COEFFICIENTS (provided for use in Tasks 4 and 5)
+Polarizability:  alpha = 1.0 * N_electrons
+IMF strength:    IMF = 6.0 * mu^2 + 1.0 * alpha
+Boiling point:   Tb (degrees C) = 3.06 * IMF + (-84.0)
+Viscosity:       eta (mPa-s) = 0.042 * IMF + (-1.55)
+
+REFERENCE DATA
+Electronegativity values (Pauling scale):
+  H: 2.20, C: 2.55, N: 3.04, O: 3.44, F: 3.98, Cl: 3.16, S: 2.58
+
+NOTE: Dipole moments (mu) are provided in the data table.
+Your task is to predict whether each molecule should be polar based on
+its Lewis structure and geometry, then validate against the given values.
+
+CANDIDATE MOLECULES
+Molecule,Formula,MW (g/mol),N_electrons,mu_literature (D),Tb_measured (C),eta_measured (mPa-s),Cost ($/L)
+Toluene,C7H8,92.1,50,0.36,109.4,0.421,1.6
+Diethyl ether,C4H10O,74.1,42,1.15,35.8,0.179,3.2
+Dodecane,C12H26,170.3,98,0.0,219.6,1.231,3.1
+Diethylene glycol,C4H10O3,106.1,58,2.31,238.4,12.288,2.2
+1-Decanol,C10H22O,158.3,90,1.76,229.2,4.665,5.8
+Acetone,C3H6O,58.1,32,2.88,56.3,0.21,2.1
+Hexane,C6H14,86.2,50,0.0,69.6,0.263,1.8
+1-Butanol,C4H10O,74.1,42,1.66,117.9,1.748,2.5
+Dichloromethane,CH2Cl2,84.9,42,1.6,40.5,0.321,2.8
+Ethylene glycol,C2H6O2,62.1,34,2.28,191.2,8.68,1.9
+
+NOTES
+- Measured Tb and viscosity values include small experimental uncertainty
+- Dipole moments are provided - use these values in your IMF calculations
+- First predict whether each molecule should be polar based on structure
+- Then validate your predictions against the given dipole moment values
+- Viscosity values are reported at 100 degrees C
